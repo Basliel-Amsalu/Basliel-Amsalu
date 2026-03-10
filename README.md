@@ -1,17 +1,17 @@
 ![c](https://github.com/Basliel-Amsalu/Basliel-Amsalu/assets/119809588/7799a6ff-1d2d-4687-8fb1-519bfd24f72a)
     
 <h1 align="center">Hi 👋, I'm Basliel Amsalu</h1>
-<h3 align="center">A passionate frontend developer from Addis Ababa,Ethiopia</h3>
+<h3 align="center">A passionate Fullstack and AI developer from Addis Ababa,Ethiopia</h3>
 <img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
 
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=basliel-amsalu&label=Profile%20views&color=0e75b6&style=flat" alt="basliel-amsalu" /> </p>
 
-- 🌱 I’m currently learning **Django, React Native**
+- 🌱 I’m currently learning **Generative AI, NLP**
 
 - 👨‍💻 Some of my projects are available at [https://basliel-portfolio.netlify.app/](https://basliel-portfolio.netlify.app/)
 
-- 💬 Ask me about **MERN, Next js, flutter**
+- 💬 Ask me about **Laravel, React/Next js, fastAPI, RAG, Langchain**
 
 - 📫 How to reach me **baslielamsalu@gmail.com**
 

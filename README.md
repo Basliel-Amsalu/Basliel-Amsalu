@@ -9,7 +9,7 @@
 
 - 🌱 I’m currently learning **Generative AI, NLP**
 
-- 👨‍💻 Some of my projects are available at [https://basliel-portfolio.netlify.app/](https://basliel-amsalu.github.io/basliel-portfolio/)
+- 👨‍💻 Some of my projects are available at [https://basliel-amsalu.github.io/basliel-portfolio/](https://basliel-amsalu.github.io/basliel-portfolio/)
 
 - 💬 Ask me about **Laravel, React/Next js, fastAPI, RAG, Langchain**
 
